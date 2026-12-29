@@ -10,11 +10,11 @@ meta:
     - content-creation
 about:
   title: Clipwright
-  description: Make UGC-style video ads without filming. Your AI assistant writes what to say and gets back a vertical clip of a realistic actor saying it, with the price shown before rendering. It also makes faceless videos from a script or a short brief.
+  description: Make short vertical ads that look filmed on a phone, and faceless videos from a script or a short brief. Your AI assistant shows the price before anything is rendered and gets back a finished MP4. A presenter speaks your script to camera when you ask for one.
   icon: https://clipwright.io/brand/clipwright-400.png
 source:
   project: https://github.com/seocombat/clipwright-mcp
-  commit: 07a8ad6ae4d3455ac6a63af6fae7590000d90d88
+  commit: 97da5d60eb0433f5d99548f8d60ce063dbd4a65a
 config:
   description: Add your Clipwright API key, issued at https://app.clipwright.io/api-keys
   secrets:
