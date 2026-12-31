@@ -14,7 +14,7 @@ about:
   icon: https://clipwright.io/brand/clipwright-400.png
 source:
   project: https://github.com/seocombat/clipwright-mcp
-  commit: c74387eb5baba973f60169fb34e55acfa7682f6c
+  commit: 76949acd53cbf3f381048601f4d86a5dd441bfce
 config:
   description: Add your Clipwright API key, issued at https://app.clipwright.io/api-keys
   secrets:
